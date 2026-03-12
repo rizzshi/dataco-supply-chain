@@ -1,0 +1,21 @@
+Market,Order Region,Shipping Mode,orders,late_rate_pct
+Africa,East Africa,First Class,280,98.93
+Africa,Southern Africa,First Class,198,98.48
+Africa,West Africa,First Class,463,97.84
+Europe,Southern Europe,First Class,1504,97.21
+Africa,North Africa,First Class,486,97.12
+Pacific Asia,South Asia,First Class,1283,96.65
+USCA,US Center ,First Class,986,96.45
+USCA,East of USA,First Class,1089,96.42
+Europe,Eastern Europe,First Class,658,96.05
+Europe,Northern Europe,First Class,1418,95.98
+LATAM,Central America,First Class,4382,95.5
+Pacific Asia,Southeast Asia,First Class,1552,95.49
+Pacific Asia,West Asia,First Class,994,95.27
+Europe,Western Europe,First Class,4312,95.25
+USCA,South of  USA ,First Class,600,95.17
+LATAM,Caribbean,First Class,1193,94.89
+Pacific Asia,Eastern Asia,First Class,1043,94.82
+USCA,West of USA ,First Class,1149,93.3
+LATAM,South America,First Class,2311,93.21
+Pacific Asia,Oceania,First Class,1366,92.97

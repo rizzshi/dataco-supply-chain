@@ -1,0 +1,28 @@
+# ── Raw & large data (never commit) ──────────────────────────────────────────
+data/raw/
+data/exports/
+
+# Large processed files
+data/processed/dataco_cleaned.csv
+
+# Large Tableau exports (too big for GitHub)
+data/tableau/tableau_orders_flat.csv
+
+# DuckDB database (binary, reproducible via db_setup.py)
+*.duckdb
+*.db
+data/sql/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# ── Editor / OS ───────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+.DS_Store
+*.swp
+

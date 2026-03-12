@@ -1,0 +1,200 @@
+shipping_mode,category_name,total_orders,late_orders,late_pct,avg_ship_days,avg_ship_variance
+Second Class,Basketball,42,42.0,100.0,5.05,3.05
+First Class,Strength Training,55,55.0,100.0,2.0,1.0
+Same Day,Golf Bags & Carts,5,5.0,100.0,1.0,1.0
+First Class,Books ,53,53.0,100.0,2.0,1.0
+First Class,Lacrosse,184,184.0,100.0,2.0,1.0
+First Class,Soccer,57,57.0,100.0,2.0,1.0
+First Class,Golf Bags & Carts,81,81.0,100.0,2.0,1.0
+First Class,Garden,73,73.0,100.0,2.0,1.0
+First Class,Golf Balls,779,766.0,98.33,2.0,1.0
+First Class,Hockey,353,347.0,98.3,2.0,1.0
+First Class,Golf Shoes,291,286.0,98.28,2.0,1.0
+First Class,Baseball & Softball,390,383.0,98.21,2.0,1.0
+First Class,Golf Apparel,193,189.0,97.93,2.0,1.0
+First Class,Men's Clothing,37,36.0,97.3,2.0,1.0
+First Class,Baby ,34,33.0,97.06,2.0,1.0
+First Class,Sporting Goods,59,57.0,96.61,2.0,1.0
+First Class,Women's Clothing,88,85.0,96.59,2.0,1.0
+First Class,Pet Supplies,84,81.0,96.43,2.0,1.0
+First Class,Computers,55,53.0,96.36,2.0,1.0
+First Class,Golf Gloves,592,568.0,95.95,2.0,1.0
+First Class,Cardio Equipment,7036,6747.0,95.89,2.0,1.0
+First Class,Music,73,70.0,95.89,2.0,1.0
+First Class,Accessories,1058,1014.0,95.84,2.0,1.0
+Second Class,As Seen on  TV!,48,46.0,95.83,4.38,2.38
+First Class,Camping & Hiking,7567,7249.0,95.8,2.0,1.0
+First Class,Shop By Sport,6310,6039.0,95.71,2.0,1.0
+First Class,Cleats,13705,13116.0,95.7,2.0,1.0
+First Class,Men's Footwear,12354,11789.0,95.43,2.0,1.0
+First Class,Water Sports,8930,8519.0,95.4,2.0,1.0
+First Class,Girls' Apparel,739,705.0,95.4,2.0,1.0
+First Class,Hunting & Shooting,216,206.0,95.37,2.0,1.0
+First Class,Toys,85,81.0,95.29,2.0,1.0
+First Class,Women's Golf Clubs,105,100.0,95.24,2.0,1.0
+First Class,Fitness Accessories,187,178.0,95.19,2.0,1.0
+First Class,Women's Apparel,12475,11865.0,95.11,2.0,1.0
+First Class,Fishing,9968,9467.0,94.97,2.0,1.0
+First Class,Indoor/Outdoor Games,10858,10292.0,94.79,2.0,1.0
+First Class,Video Games,96,91.0,94.79,2.0,1.0
+First Class,Cameras ,152,144.0,94.74,2.0,1.0
+First Class,Kids' Golf Clubs,202,190.0,94.06,2.0,1.0
+First Class,Electronics,1862,1751.0,94.04,2.0,1.0
+First Class,Consumer Electronics,62,58.0,93.55,2.0,1.0
+First Class,DVDs,62,58.0,93.55,2.0,1.0
+First Class,CDs ,45,42.0,93.33,2.0,1.0
+First Class,Trade-In,541,503.0,92.98,2.0,1.0
+First Class,Crafts,85,79.0,92.94,2.0,1.0
+First Class,Health and Beauty,67,62.0,92.54,2.0,1.0
+First Class,Tennis & Racquet,200,185.0,92.5,2.0,1.0
+First Class,Children's Clothing,78,72.0,92.31,2.0,1.0
+First Class,Men's Golf Clubs,133,121.0,90.98,2.0,1.0
+First Class,Boxing & MMA,242,220.0,90.91,2.0,1.0
+First Class,As Seen on  TV!,33,29.0,87.88,2.0,1.0
+Second Class,Fitness Accessories,218,184.0,84.4,4.03,2.03
+Second Class,Golf Shoes,428,358.0,83.64,4.11,2.11
+Second Class,Consumer Electronics,101,83.0,82.18,4.2,2.2
+Second Class,Golf Balls,972,797.0,82.0,4.05,2.05
+Second Class,Strength Training,79,64.0,81.01,4.16,2.16
+Second Class,Garden,87,70.0,80.46,4.24,2.24
+Second Class,Computers,71,57.0,80.28,4.17,2.17
+First Class,Basketball,58,46.0,79.31,2.0,1.0
+Second Class,Lacrosse,251,199.0,79.28,3.94,1.94
+Second Class,Baseball & Softball,495,390.0,78.79,4.14,2.14
+Second Class,Trade-In,780,613.0,78.59,4.15,2.15
+Second Class,Music,83,65.0,78.31,3.9,1.9
+Second Class,Accessories,1274,995.0,78.1,3.99,1.99
+Second Class,Golf Gloves,760,593.0,78.03,4.02,2.02
+Second Class,Electronics,2224,1734.0,77.97,3.99,1.99
+Second Class,Women's Clothing,152,118.0,77.63,4.02,2.02
+Second Class,Shop By Sport,7929,6152.0,77.59,4.04,2.04
+Second Class,Sporting Goods,71,55.0,77.46,4.17,2.17
+Second Class,Cameras ,115,89.0,77.39,4.12,2.12
+Second Class,Health and Beauty,66,51.0,77.27,3.8,1.8
+Second Class,Cleats,17650,13623.0,77.18,4.0,2.0
+Second Class,Video Games,175,135.0,77.14,3.98,1.98
+Second Class,Fishing,12279,9462.0,77.06,3.98,1.98
+Second Class,Boxing & MMA,345,265.0,76.81,4.01,2.01
+Second Class,Indoor/Outdoor Games,13753,10561.0,76.79,3.98,1.98
+Second Class,Water Sports,11357,8692.0,76.53,3.97,1.97
+Second Class,Pet Supplies,119,91.0,76.47,3.92,1.92
+Second Class,Children's Clothing,146,111.0,76.03,4.01,2.01
+Second Class,Men's Footwear,16320,12406.0,76.02,3.96,1.96
+Second Class,Women's Apparel,14784,11180.0,75.62,3.98,1.98
+Second Class,Hockey,335,253.0,75.52,4.05,2.05
+Second Class,Toys,98,74.0,75.51,3.89,1.89
+Second Class,Hunting & Shooting,351,265.0,75.5,3.88,1.88
+Second Class,Cardio Equipment,8793,6632.0,75.42,3.97,1.97
+Second Class,Books ,64,48.0,75.0,3.92,1.92
+Second Class,Men's Clothing,32,24.0,75.0,4.03,2.03
+Second Class,Golf Bags & Carts,40,30.0,75.0,4.22,2.23
+Second Class,Camping & Hiking,9944,7453.0,74.95,3.91,1.91
+Second Class,Girls' Apparel,838,627.0,74.82,4.07,2.07
+Second Class,Women's Golf Clubs,140,104.0,74.29,4.15,2.15
+Second Class,Crafts,100,74.0,74.0,3.95,1.95
+Second Class,Golf Apparel,267,197.0,73.78,3.84,1.84
+Second Class,Tennis & Racquet,269,198.0,73.61,3.83,1.83
+Second Class,DVDs,89,65.0,73.03,3.97,1.97
+Second Class,Men's Golf Clubs,180,131.0,72.78,3.86,1.86
+Same Day,Books ,44,32.0,72.73,0.75,0.75
+Second Class,CDs ,33,24.0,72.73,4.03,2.03
+Second Class,Baby ,29,21.0,72.41,3.93,1.93
+Second Class,Soccer,115,83.0,72.17,4.34,2.34
+Second Class,Kids' Golf Clubs,249,175.0,70.28,4.06,2.06
+Same Day,DVDs,16,11.0,68.75,0.81,0.81
+Same Day,Fitness Accessories,37,22.0,59.46,0.59,0.59
+Same Day,Hunting & Shooting,119,69.0,57.98,0.61,0.61
+Same Day,Pet Supplies,40,23.0,57.5,0.57,0.57
+Same Day,Baby ,27,15.0,55.56,0.56,0.56
+Same Day,Lacrosse,62,34.0,54.84,0.55,0.55
+Same Day,Consumer Electronics,33,18.0,54.55,0.58,0.58
+Same Day,Baseball & Softball,109,57.0,52.29,0.53,0.53
+Same Day,Girls' Apparel,221,115.0,52.04,0.52,0.52
+Same Day,Garden,29,15.0,51.72,0.52,0.52
+Same Day,Electronics,653,329.0,50.38,0.52,0.52
+Same Day,Golf Shoes,128,64.0,50.0,0.55,0.55
+Same Day,Music,22,11.0,50.0,0.55,0.55
+Same Day,Video Games,47,23.0,48.94,0.51,0.51
+Same Day,Hockey,129,63.0,48.84,0.51,0.51
+Same Day,Women's Clothing,39,19.0,48.72,0.51,0.51
+Same Day,Sporting Goods,21,10.0,47.62,0.57,0.57
+Same Day,Indoor/Outdoor Games,3964,1883.0,47.5,0.5,0.5
+Same Day,Boxing & MMA,102,48.0,47.06,0.51,0.51
+Same Day,Fishing,3160,1478.0,46.77,0.49,0.49
+Same Day,Shop By Sport,2173,1015.0,46.71,0.48,0.48
+Same Day,Camping & Hiking,2714,1249.0,46.02,0.48,0.48
+Same Day,Accessories,326,150.0,46.01,0.48,0.48
+Same Day,Women's Apparel,4096,1879.0,45.87,0.47,0.47
+Same Day,Men's Footwear,4367,1981.0,45.36,0.47,0.47
+Same Day,Cleats,4994,2240.0,44.85,0.47,0.47
+Same Day,Water Sports,3119,1386.0,44.44,0.46,0.46
+Same Day,CDs ,18,8.0,44.44,0.44,0.44
+Standard Class,Lacrosse,764,332.0,43.46,4.14,0.14
+Standard Class,Golf Bags & Carts,106,46.0,43.4,4.05,0.05
+Same Day,Cardio Equipment,2415,1044.0,43.23,0.45,0.45
+Same Day,Trade-In,146,63.0,43.15,0.43,0.43
+Same Day,Golf Balls,339,143.0,42.18,0.51,0.51
+Standard Class,Soccer,296,124.0,41.89,4.13,0.13
+Standard Class,Hunting & Shooting,965,402.0,41.66,4.03,0.03
+Standard Class,Tennis & Racquet,704,292.0,41.48,4.12,0.12
+Same Day,Golf Gloves,219,90.0,41.1,0.46,0.46
+Same Day,Kids' Golf Clubs,73,30.0,41.1,0.47,0.47
+Standard Class,Kids' Golf Clubs,871,356.0,40.87,4.12,0.12
+Standard Class,Strength Training,259,105.0,40.54,4.12,0.12
+Standard Class,Accessories,3819,1538.0,40.27,4.02,0.02
+Standard Class,As Seen on  TV!,147,59.0,40.14,4.05,0.05
+Standard Class,Music,256,102.0,39.84,4.02,0.02
+Standard Class,Crafts,285,113.0,39.65,4.07,0.07
+Standard Class,Video Games,520,206.0,39.62,4.03,0.03
+Standard Class,DVDs,316,125.0,39.56,4.02,0.02
+Standard Class,Electronics,6906,2724.0,39.44,4.02,0.02
+Standard Class,Toys,322,127.0,39.44,4.04,0.04
+Standard Class,Books ,244,96.0,39.34,4.03,0.03
+Standard Class,Golf Gloves,2330,915.0,39.27,4.05,0.05
+Standard Class,Trade-In,2093,820.0,39.18,4.03,0.03
+Standard Class,Women's Clothing,371,145.0,39.08,4.02,0.02
+Standard Class,Health and Beauty,215,84.0,39.07,4.01,0.01
+Standard Class,Children's Clothing,401,155.0,38.65,3.99,-0.01
+Standard Class,Camping & Hiking,30151,11630.0,38.57,4.01,0.01
+Same Day,Men's Clothing,13,5.0,38.46,0.46,0.46
+Standard Class,Cleats,53456,20515.0,38.38,4.01,0.01
+Standard Class,CDs ,175,67.0,38.29,4.03,0.03
+Standard Class,Indoor/Outdoor Games,42306,16197.0,38.29,4.0,-0.0
+Standard Class,Pet Supplies,249,95.0,38.15,4.06,0.06
+Standard Class,Men's Clothing,126,48.0,38.1,3.99,-0.01
+Standard Class,Women's Golf Clubs,386,147.0,38.08,3.97,-0.03
+Standard Class,Golf Apparel,1072,408.0,38.06,4.01,0.01
+Standard Class,Shop By Sport,23641,8991.0,38.03,3.99,-0.01
+Standard Class,Fishing,38030,14442.0,37.98,3.98,-0.02
+Standard Class,Garden,295,112.0,37.97,3.94,-0.06
+Standard Class,Girls' Apparel,2598,984.0,37.88,4.01,0.01
+Standard Class,Cardio Equipment,27499,10407.0,37.85,3.99,-0.01
+Standard Class,Men's Footwear,48643,18403.0,37.83,4.0,-0.0
+Standard Class,Women's Apparel,45744,17241.0,37.69,3.99,-0.01
+Standard Class,Golf Balls,3326,1251.0,37.61,4.0,-0.0
+Standard Class,Men's Golf Clubs,684,257.0,37.57,3.83,-0.17
+Same Day,Toys,24,9.0,37.5,0.42,0.42
+Standard Class,Fitness Accessories,669,250.0,37.37,4.03,0.03
+Standard Class,Water Sports,33472,12496.0,37.33,3.98,-0.02
+Standard Class,Boxing & MMA,855,319.0,37.31,4.01,0.01
+Same Day,Children's Clothing,27,10.0,37.04,0.44,0.44
+Standard Class,Computers,300,111.0,37.0,3.96,-0.04
+Standard Class,Sporting Goods,206,76.0,36.89,3.98,-0.02
+Standard Class,Hockey,1410,513.0,36.38,3.94,-0.06
+Same Day,Cameras ,22,8.0,36.36,0.36,0.36
+Same Day,Strength Training,11,4.0,36.36,0.36,0.36
+Same Day,Crafts,14,5.0,35.71,0.43,0.43
+Same Day,Soccer,28,10.0,35.71,0.36,0.36
+Same Day,Health and Beauty,14,5.0,35.71,0.36,0.36
+Standard Class,Basketball,150,52.0,34.67,3.61,-0.39
+Standard Class,Golf Shoes,1117,383.0,34.29,3.91,-0.09
+Standard Class,Baby ,117,40.0,34.19,3.89,-0.11
+Standard Class,Cameras ,303,103.0,33.99,3.93,-0.07
+Standard Class,Consumer Electronics,235,79.0,33.62,3.88,-0.12
+Same Day,Golf Apparel,82,27.0,32.93,0.33,0.33
+Standard Class,Baseball & Softball,1345,436.0,32.42,3.87,-0.13
+Same Day,Tennis & Racquet,60,17.0,28.33,0.28,0.28
+Same Day,Women's Golf Clubs,17,4.0,23.53,0.24,0.24
+Same Day,As Seen on  TV!,9,2.0,22.22,0.22,0.22
+Same Day,Men's Golf Clubs,34,7.0,20.59,0.29,0.29
+Same Day,Computers,16,3.0,18.75,0.19,0.19

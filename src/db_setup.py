@@ -1,0 +1,210 @@
+import duckdb
+import os
+
+PROCESSED = os.path.expanduser('~/dataco-supply-chain/data/processed')
+SQL_DIR   = os.path.expanduser('~/dataco-supply-chain/data/sql')
+SQL_VIEWS = os.path.expanduser('~/dataco-supply-chain/sql')
+DOCS      = os.path.expanduser('~/dataco-supply-chain/docs')
+
+os.makedirs(SQL_DIR, exist_ok=True)
+os.makedirs(SQL_VIEWS, exist_ok=True)
+
+CSV_PATH  = os.path.join(PROCESSED, 'dataco_cleaned.csv')
+DB_PATH   = os.path.join(SQL_DIR, 'dataco.duckdb')
+
+# ── STEP 1: Connect ────────────────────────────────────────────────────────────
+print("=" * 70)
+print("STEP 1 — Connect to DuckDB")
+print("=" * 70)
+con = duckdb.connect(DB_PATH)
+print(f"Connected: {DB_PATH}")
+
+# ── STEP 2: Load base table ────────────────────────────────────────────────────
+print()
+print("=" * 70)
+print("STEP 2 — Load cleaned CSV → orders_raw")
+print("=" * 70)
+
+con.execute(f"""
+    CREATE OR REPLACE TABLE orders_raw AS
+    SELECT * FROM read_csv_auto('{CSV_PATH}',
+                                 header=true,
+                                 dateformat='%m/%d/%Y %H:%M')
+""")
+
+row_count = con.execute("SELECT COUNT(*) FROM orders_raw").fetchone()[0]
+col_count = len(con.execute("SELECT * FROM orders_raw LIMIT 0").description)
+print(f"orders_raw loaded: {row_count:,} rows x {col_count} columns")
+
+# ── STEP 3: Create 4 views ─────────────────────────────────────────────────────
+print()
+print("=" * 70)
+print("STEP 3 — Creating 4 normalised views")
+print("=" * 70)
+
+views_sql = {}
+
+# VIEW 1: v_orders
+views_sql['v_orders'] = """
+CREATE OR REPLACE VIEW v_orders AS
+SELECT
+    MIN("Order Id")                          AS "Order Id",
+    MIN("order date (DateOrders)")           AS "Order Date (DateOrders)",
+    MIN("shipping date (DateOrders)")        AS "Ship Date (DateOrders)",
+    MIN("Order Status")                      AS "Order Status",
+    MIN("Market")                            AS "Market",
+    MIN("Order Region")                      AS "Order Region",
+    MIN("Order Country")                     AS "Order Country",
+    MIN("Order Customer Id")                 AS "Order Customer Id",
+    MIN("Customer Segment")                  AS "Customer Segment",
+    MIN("Sales")                             AS "Sales",
+    MIN("Order Profit Per Order")            AS "Order Profit Per Order",
+    MIN("Shipping Mode")                     AS "Shipping Mode",
+    MIN("Days for shipping (real)")          AS "Days for shipping (real)",
+    MIN("Days for shipment (scheduled)")     AS "Days for shipment (scheduled)",
+    MIN("Late_delivery_risk")                AS "Late_delivery_risk",
+    MIN("Delivery Status")                   AS "Delivery Status"
+FROM orders_raw
+GROUP BY "Order Id"
+"""
+
+# VIEW 2: v_order_items
+views_sql['v_order_items'] = """
+CREATE OR REPLACE VIEW v_order_items AS
+SELECT
+    "Order Id",
+    "Order Item Id",
+    "Product Name",
+    "Category Name",
+    "Department Name",
+    "Order Item Quantity",
+    "Order Item Total",
+    "Order Item Profit Ratio",
+    "Order Item Discount",
+    "Order Item Discount Rate"
+FROM orders_raw
+"""
+
+# VIEW 3: v_customers
+views_sql['v_customers'] = """
+CREATE OR REPLACE VIEW v_customers AS
+SELECT DISTINCT
+    "Order Customer Id",
+    "Customer City",
+    "Customer State",
+    "Customer Country",
+    "Customer Segment",
+    "Customer Fname",
+    "Customer Lname"
+FROM orders_raw
+"""
+
+# VIEW 4: v_delivery_performance
+views_sql['v_delivery_performance'] = """
+CREATE OR REPLACE VIEW v_delivery_performance AS
+SELECT
+    "Order Id",
+    "order date (DateOrders)"                                            AS "Order Date (DateOrders)",
+    "shipping date (DateOrders)"                                         AS "Ship Date (DateOrders)",
+    "Shipping Mode",
+    "Days for shipping (real)",
+    "Days for shipment (scheduled)",
+    "Delivery Status",
+    "Late_delivery_risk",
+    "Market",
+    "Order Region",
+    "Category Name",
+    ("Days for shipping (real)" - "Days for shipment (scheduled)")       AS shipping_variance,
+    CASE WHEN "Late_delivery_risk" = 1 THEN TRUE ELSE FALSE END          AS is_late,
+    YEAR(TRY_CAST("order date (DateOrders)" AS TIMESTAMP))               AS order_year,
+    MONTH(TRY_CAST("order date (DateOrders)" AS TIMESTAMP))              AS order_month,
+    STRFTIME(TRY_CAST("order date (DateOrders)" AS TIMESTAMP), '%Y-%m')  AS order_yearmonth
+FROM orders_raw
+"""
+
+for view_name, sql in views_sql.items():
+    con.execute(sql)
+    cnt = con.execute(f"SELECT COUNT(*) FROM {view_name}").fetchone()[0]
+    print(f"  Created {view_name}: {cnt:,} rows")
+
+# ── STEP 4: Save SQL to file ───────────────────────────────────────────────────
+print()
+print("=" * 70)
+print("STEP 4 — Saving sql/01_views.sql")
+print("=" * 70)
+
+with open(os.path.join(SQL_VIEWS, '01_views.sql'), 'w') as f:
+    f.write("-- DataCo Supply Chain — Normalised Views\n")
+    f.write("-- Generated by src/db_setup.py\n\n")
+    for view_name, sql in views_sql.items():
+        f.write(f"-- {view_name}\n")
+        f.write(sql.strip())
+        f.write(";\n\n")
+print("Saved: sql/01_views.sql")
+
+# ── STEP 5: Validate each view ────────────────────────────────────────────────
+print()
+print("=" * 70)
+print("STEP 5 — Validation: COUNT + LIMIT 3 per view")
+print("=" * 70)
+
+doc_rows = []
+for view_name in views_sql.keys():
+    count = con.execute(f"SELECT COUNT(*) FROM {view_name}").fetchone()[0]
+    sample = con.execute(f"SELECT * FROM {view_name} LIMIT 3").df()
+    cols   = list(sample.columns)
+    print(f"\n── {view_name} — {count:,} rows, {len(cols)} columns ──")
+    print(f"   Columns: {cols}")
+    print(sample.to_string(index=False))
+    assert count > 0, f"VALIDATION FAILED: {view_name} returned 0 rows!"
+    doc_rows.append((view_name, count, cols))
+
+print()
+print("All views validated — no zero-row results.")
+
+# ── STEP 6: Document in sql_layer.md ─────────────────────────────────────────
+print()
+print("=" * 70)
+print("STEP 6 — Writing docs/sql_layer.md")
+print("=" * 70)
+
+view_meta = {
+    'v_orders': {
+        'purpose': 'One row per order header — deduplicated on Order Id',
+        'computed': 'None (deduplication via GROUP BY + MIN)',
+    },
+    'v_order_items': {
+        'purpose': 'One row per order line item',
+        'computed': 'None',
+    },
+    'v_customers': {
+        'purpose': 'Distinct customer records — deduplicated on Order Customer Id',
+        'computed': 'None (DISTINCT on Order Customer Id)',
+    },
+    'v_delivery_performance': {
+        'purpose': 'Delivery analysis table — one row per order item with computed delivery metrics',
+        'computed': 'shipping_variance, is_late, order_year, order_month, order_yearmonth',
+    },
+}
+
+with open(os.path.join(DOCS, 'sql_layer.md'), 'w') as f:
+    f.write("# SQL Layer — one entry per view/table created\n\n")
+    f.write(f"**Database:** data/sql/dataco.duckdb  \n")
+    f.write(f"**Base table:** orders_raw ({row_count:,} rows, {col_count} columns)  \n\n")
+    f.write("---\n\n")
+    for view_name, count, cols in doc_rows:
+        meta = view_meta[view_name]
+        f.write(f"## {view_name}\n\n")
+        f.write(f"**Purpose:** {meta['purpose']}  \n")
+        f.write(f"**Row count:** {count:,}  \n")
+        f.write(f"**Columns ({len(cols)}):** {', '.join(cols)}  \n")
+        f.write(f"**Computed columns:** {meta['computed']}  \n\n")
+        f.write("---\n\n")
+
+print("Saved: docs/sql_layer.md")
+print()
+print("=" * 70)
+print("PROMPT 3 — DB SETUP COMPLETE")
+print("=" * 70)
+
+con.close()

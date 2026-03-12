@@ -1,0 +1,854 @@
+order_yearmonth,Category Name,orders,revenue
+2015-01,Fishing,474,194749.47
+2015-01,Cleats,653,128782.37
+2015-01,Camping & Hiking,375,111839.43
+2015-01,Cardio Equipment,383,103588.72
+2015-01,Indoor/Outdoor Games,520,84972.34
+2015-01,Water Sports,421,84693.29
+2015-01,Women's Apparel,542,83439.5
+2015-01,Men's Footwear,529,72398.6
+2015-01,Shop By Sport,326,38165.81
+2015-01,Electronics,123,13496.49
+2015-01,Girls' Apparel,38,5112.63
+2015-01,Accessories,56,3418.71
+2015-01,Baseball & Softball,20,3277.17
+2015-01,Golf Shoes,16,2653.63
+2015-01,Golf Balls,52,2344.86
+2015-01,Trade-In,38,2291.76
+2015-01,Golf Gloves,29,1985.27
+2015-01,Tennis & Racquet,16,1802.29
+2015-01,Hockey,26,1633.12
+2015-01,Hunting & Shooting,17,1344.74
+2015-01,Fitness Accessories,13,1202.61
+2015-01,Boxing & MMA,8,1198.33
+2015-01,Lacrosse,10,657.0
+2015-01,Golf Apparel,9,334.02
+2015-02,Fishing,387,158885.4
+2015-02,Cleats,544,108022.35
+2015-02,Camping & Hiking,341,105685.37
+2015-02,Cardio Equipment,290,85932.09
+2015-02,Women's Apparel,492,81310.0
+2015-02,Water Sports,384,77835.67
+2015-02,Men's Footwear,528,74998.38
+2015-02,Indoor/Outdoor Games,449,71423.06
+2015-02,Shop By Sport,294,33571.87
+2015-02,Electronics,107,11886.56
+2015-02,Girls' Apparel,50,5371.99
+2015-02,Accessories,51,3319.24
+2015-02,Golf Shoes,15,2606.5
+2015-02,Baseball & Softball,18,2078.15
+2015-02,Golf Balls,44,1996.06
+2015-02,Golf Gloves,25,1493.84
+2015-02,Hockey,22,1337.19
+2015-02,Trade-In,27,1212.84
+2015-02,Tennis & Racquet,9,1128.13
+2015-02,Hunting & Shooting,14,999.71
+2015-02,Golf Apparel,11,590.69
+2015-02,Boxing & MMA,4,461.19
+2015-02,Lacrosse,8,454.32
+2015-02,Fitness Accessories,7,411.82
+2015-03,Fishing,454,188795.8
+2015-03,Cleats,636,127037.82
+2015-03,Camping & Hiking,368,109072.13
+2015-03,Cardio Equipment,363,101114.37
+2015-03,Women's Apparel,562,90065.0
+2015-03,Indoor/Outdoor Games,541,86462.21
+2015-03,Water Sports,432,86170.2
+2015-03,Men's Footwear,527,72181.52
+2015-03,Shop By Sport,336,40114.09
+2015-03,Electronics,117,12984.37
+2015-03,Girls' Apparel,46,5410.58
+2015-03,Accessories,65,4041.21
+2015-03,Golf Balls,66,3532.94
+2015-03,Baseball & Softball,19,3233.87
+2015-03,Golf Gloves,35,2456.81
+2015-03,Golf Shoes,14,2308.8
+2015-03,Trade-In,43,2039.99
+2015-03,Tennis & Racquet,15,1947.6
+2015-03,Boxing & MMA,13,1807.14
+2015-03,Hockey,17,955.16
+2015-03,Hunting & Shooting,13,902.39
+2015-03,Lacrosse,10,670.86
+2015-03,Fitness Accessories,9,566.84
+2015-03,Golf Apparel,6,178.41
+2015-04,Fishing,464,188019.84
+2015-04,Cleats,615,117881.64
+2015-04,Camping & Hiking,370,112406.39
+2015-04,Cardio Equipment,324,93024.76
+2015-04,Water Sports,429,87916.11
+2015-04,Women's Apparel,542,87034.0
+2015-04,Indoor/Outdoor Games,494,79371.83
+2015-04,Men's Footwear,564,76317.12
+2015-04,Shop By Sport,280,33726.11
+2015-04,Electronics,92,9588.25
+2015-04,Girls' Apparel,45,5237.99
+2015-04,Accessories,53,3426.22
+2015-04,Baseball & Softball,21,2851.78
+2015-04,Golf Balls,55,2672.42
+2015-04,Fitness Accessories,21,2131.56
+2015-04,Golf Gloves,29,2052.34
+2015-04,Boxing & MMA,13,1903.07
+2015-04,Trade-In,33,1794.31
+2015-04,Hockey,16,1045.76
+2015-04,Tennis & Racquet,7,1021.72
+2015-04,Golf Shoes,4,725.4
+2015-04,Golf Apparel,12,689.66
+2015-04,Hunting & Shooting,8,656.32
+2015-04,Lacrosse,10,509.8
+2015-05,Fishing,455,185279.98
+2015-05,Cardio Equipment,417,124067.61
+2015-05,Cleats,627,119680.71
+2015-05,Camping & Hiking,359,105679.38
+2015-05,Water Sports,428,88912.05
+2015-05,Women's Apparel,543,86531.25
+2015-05,Indoor/Outdoor Games,516,76865.56
+2015-05,Men's Footwear,546,75190.76
+2015-05,Shop By Sport,335,36927.05
+2015-05,Electronics,118,13298.48
+2015-05,Accessories,70,5257.71
+2015-05,Girls' Apparel,41,5020.3
+2015-05,Golf Gloves,43,3291.78
+2015-05,Golf Balls,62,3278.38
+2015-05,Golf Shoes,14,2851.55
+2015-05,Baseball & Softball,26,2509.03
+2015-05,Hockey,31,1838.74
+2015-05,Boxing & MMA,12,1672.46
+2015-05,Trade-In,27,1566.75
+2015-05,Lacrosse,14,1051.57
+2015-05,Fitness Accessories,10,956.97
+2015-05,Hunting & Shooting,9,821.11
+2015-05,Tennis & Racquet,7,769.32
+2015-05,Golf Apparel,11,621.27
+2015-06,Fishing,463,193339.55
+2015-06,Cleats,612,115461.06
+2015-06,Cardio Equipment,381,112302.86
+2015-06,Camping & Hiking,355,110843.51
+2015-06,Water Sports,408,82729.4
+2015-06,Women's Apparel,504,78256.25
+2015-06,Men's Footwear,547,77795.09
+2015-06,Indoor/Outdoor Games,482,76440.76
+2015-06,Shop By Sport,289,33975.59
+2015-06,Electronics,109,11983.47
+2015-06,Girls' Apparel,51,5624.12
+2015-06,Accessories,64,4382.7
+2015-06,Golf Shoes,16,2891.85
+2015-06,Baseball & Softball,16,2268.55
+2015-06,Golf Balls,45,1998.34
+2015-06,Golf Gloves,28,1870.96
+2015-06,Hockey,26,1476.8
+2015-06,Trade-In,30,1460.33
+2015-06,Boxing & MMA,7,1101.59
+2015-06,Fitness Accessories,10,1096.24
+2015-06,Tennis & Racquet,10,1067.4
+2015-06,Hunting & Shooting,9,749.74
+2015-06,Golf Apparel,12,690.07
+2015-06,Lacrosse,5,435.83
+2015-07,Fishing,443,185188.0
+2015-07,Cleats,630,122820.26
+2015-07,Camping & Hiking,375,111113.49
+2015-07,Cardio Equipment,343,97300.07
+2015-07,Women's Apparel,589,97078.25
+2015-07,Water Sports,428,84813.28
+2015-07,Indoor/Outdoor Games,537,82314.12
+2015-07,Men's Footwear,562,77551.36
+2015-07,Shop By Sport,309,35016.22
+2015-07,Electronics,115,12262.66
+2015-07,Girls' Apparel,49,4620.27
+2015-07,Accessories,68,4204.27
+2015-07,Baseball & Softball,25,3016.34
+2015-07,Golf Gloves,29,2417.31
+2015-07,Golf Balls,48,2276.18
+2015-07,Golf Shoes,11,2207.08
+2015-07,Tennis & Racquet,16,1911.61
+2015-07,Trade-In,33,1700.3
+2015-07,Hunting & Shooting,13,1071.08
+2015-07,Hockey,16,1037.86
+2015-07,Golf Apparel,15,856.44
+2015-07,Lacrosse,10,838.4
+2015-07,Fitness Accessories,6,683.73
+2015-07,Boxing & MMA,5,638.21
+2015-08,Fishing,456,182858.11
+2015-08,Cleats,655,129844.49
+2015-08,Camping & Hiking,367,109619.58
+2015-08,Cardio Equipment,338,101552.57
+2015-08,Water Sports,426,87670.12
+2015-08,Women's Apparel,566,86336.5
+2015-08,Men's Footwear,584,80389.67
+2015-08,Indoor/Outdoor Games,451,70376.17
+2015-08,Shop By Sport,318,36025.88
+2015-08,Electronics,115,12826.18
+2015-08,Accessories,63,4654.48
+2015-08,Girls' Apparel,40,4613.59
+2015-08,Golf Balls,60,2795.46
+2015-08,Golf Shoes,9,2067.33
+2015-08,Baseball & Softball,14,1791.96
+2015-08,Hockey,27,1774.16
+2015-08,Tennis & Racquet,12,1706.9
+2015-08,Hunting & Shooting,20,1553.78
+2015-08,Trade-In,30,1511.0
+2015-08,Golf Gloves,23,1470.26
+2015-08,Boxing & MMA,9,1123.05
+2015-08,Fitness Accessories,11,965.18
+2015-08,Lacrosse,12,843.67
+2015-08,Golf Apparel,17,822.78
+2015-09,Fishing,456,182624.13
+2015-09,Camping & Hiking,387,117609.52
+2015-09,Cleats,602,117289.24
+2015-09,Cardio Equipment,341,100115.93
+2015-09,Women's Apparel,542,84237.75
+2015-09,Indoor/Outdoor Games,505,80382.44
+2015-09,Men's Footwear,561,79170.37
+2015-09,Water Sports,395,78323.64
+2015-09,Shop By Sport,309,36839.01
+2015-09,Electronics,115,12433.8
+2015-09,Girls' Apparel,41,4611.36
+2015-09,Accessories,60,4081.21
+2015-09,Baseball & Softball,25,3277.35
+2015-09,Golf Balls,46,2369.03
+2015-09,Golf Shoes,7,1716.65
+2015-09,Boxing & MMA,9,1495.73
+2015-09,Tennis & Racquet,13,1476.36
+2015-09,Golf Gloves,28,1417.31
+2015-09,Hockey,19,1320.0
+2015-09,Trade-In,22,1062.83
+2015-09,Hunting & Shooting,11,952.78
+2015-09,Fitness Accessories,10,930.71
+2015-09,Lacrosse,7,442.81
+2015-09,Golf Apparel,7,342.41
+2015-10,Fishing,468,188383.82
+2015-10,Cleats,608,117152.43
+2015-10,Camping & Hiking,387,115293.68
+2015-10,Cardio Equipment,384,112051.75
+2015-10,Women's Apparel,568,88135.0
+2015-10,Water Sports,429,86990.16
+2015-10,Indoor/Outdoor Games,514,81084.85
+2015-10,Men's Footwear,576,79132.03
+2015-10,Shop By Sport,319,35126.5
+2015-10,Electronics,100,10837.11
+2015-10,Girls' Apparel,55,6301.57
+2015-10,Accessories,66,4819.79
+2015-10,Golf Balls,59,3170.32
+2015-10,Golf Gloves,22,2225.7
+2015-10,Golf Shoes,11,1919.45
+2015-10,Baseball & Softball,14,1859.15
+2015-10,Boxing & MMA,13,1647.15
+2015-10,Fitness Accessories,16,1429.16
+2015-10,Hockey,21,1383.05
+2015-10,Trade-In,25,1247.66
+2015-10,Tennis & Racquet,9,1029.37
+2015-10,Lacrosse,14,830.05
+2015-10,Hunting & Shooting,7,576.71
+2015-10,Golf Apparel,9,504.64
+2015-11,Fishing,465,193705.53
+2015-11,Cleats,619,118843.87
+2015-11,Camping & Hiking,384,115889.14
+2015-11,Cardio Equipment,333,96790.53
+2015-11,Water Sports,425,83437.36
+2015-11,Indoor/Outdoor Games,509,80297.68
+2015-11,Women's Apparel,510,79750.25
+2015-11,Men's Footwear,573,77185.44
+2015-11,Shop By Sport,323,37254.67
+2015-11,Electronics,130,14168.86
+2015-11,Accessories,73,4664.73
+2015-11,Girls' Apparel,36,4037.88
+2015-11,Golf Gloves,44,3187.04
+2015-11,Golf Balls,56,2645.62
+2015-11,Baseball & Softball,19,1952.89
+2015-11,Trade-In,33,1720.01
+2015-11,Golf Shoes,9,1640.6
+2015-11,Tennis & Racquet,10,1526.5
+2015-11,Boxing & MMA,11,1273.37
+2015-11,Hunting & Shooting,16,1270.65
+2015-11,Fitness Accessories,15,1180.39
+2015-11,Hockey,20,1161.05
+2015-11,Golf Apparel,12,669.66
+2015-11,Lacrosse,6,348.85
+2015-12,Fishing,490,201331.12
+2015-12,Cleats,613,119517.58
+2015-12,Camping & Hiking,347,104923.44
+2015-12,Cardio Equipment,355,103014.38
+2015-12,Water Sports,428,89477.02
+2015-12,Men's Footwear,608,84228.89
+2015-12,Women's Apparel,518,84037.25
+2015-12,Indoor/Outdoor Games,542,83488.62
+2015-12,Shop By Sport,322,36686.01
+2015-12,Electronics,137,14245.65
+2015-12,Girls' Apparel,43,5502.95
+2015-12,Accessories,59,4164.18
+2015-12,Baseball & Softball,24,3215.55
+2015-12,Golf Balls,56,2794.64
+2015-12,Golf Shoes,12,2386.8
+2015-12,Golf Gloves,27,1975.82
+2015-12,Boxing & MMA,13,1882.73
+2015-12,Hockey,28,1756.58
+2015-12,Trade-In,40,1549.4
+2015-12,Tennis & Racquet,14,1486.22
+2015-12,Fitness Accessories,11,875.78
+2015-12,Hunting & Shooting,7,767.44
+2015-12,Lacrosse,10,658.48
+2015-12,Golf Apparel,14,560.39
+2016-01,Fishing,481,198657.26
+2016-01,Cleats,621,117970.37
+2016-01,Camping & Hiking,371,112100.41
+2016-01,Cardio Equipment,372,106124.3
+2016-01,Women's Apparel,590,92998.0
+2016-01,Indoor/Outdoor Games,517,82199.68
+2016-01,Water Sports,404,81658.46
+2016-01,Men's Footwear,566,79771.57
+2016-01,Shop By Sport,292,34162.38
+2016-01,Electronics,105,11297.98
+2016-01,Accessories,61,4150.33
+2016-01,Girls' Apparel,31,3216.07
+2016-01,Golf Balls,62,2927.86
+2016-01,Baseball & Softball,16,1797.28
+2016-01,Golf Gloves,23,1735.46
+2016-01,Hockey,28,1690.59
+2016-01,Trade-In,34,1606.24
+2016-01,Boxing & MMA,9,1431.14
+2016-01,Tennis & Racquet,9,1154.66
+2016-01,Golf Shoes,7,1025.38
+2016-01,Fitness Accessories,14,937.36
+2016-01,Hunting & Shooting,9,906.9
+2016-01,Lacrosse,5,402.84
+2016-01,Golf Apparel,9,361.11
+2016-02,Fishing,463,186195.94
+2016-02,Cleats,563,110353.57
+2016-02,Camping & Hiking,344,103218.05
+2016-02,Cardio Equipment,321,91461.78
+2016-02,Indoor/Outdoor Games,508,79913.63
+2016-02,Women's Apparel,497,77038.5
+2016-02,Water Sports,381,76847.72
+2016-02,Men's Footwear,531,74199.6
+2016-02,Shop By Sport,274,31803.59
+2016-02,Electronics,109,12010.2
+2016-02,Girls' Apparel,48,6147.76
+2016-02,Accessories,56,3996.34
+2016-02,Baseball & Softball,20,2977.25
+2016-02,Golf Balls,56,2807.71
+2016-02,Golf Shoes,10,2062.78
+2016-02,Golf Gloves,30,1862.43
+2016-02,Boxing & MMA,10,1416.58
+2016-02,Trade-In,31,1381.57
+2016-02,Tennis & Racquet,13,1059.96
+2016-02,Hunting & Shooting,11,977.08
+2016-02,Hockey,14,706.36
+2016-02,Lacrosse,7,592.51
+2016-02,Fitness Accessories,8,572.61
+2016-02,Golf Apparel,9,513.23
+2016-03,Fishing,456,189793.74
+2016-03,Cleats,655,129364.87
+2016-03,Camping & Hiking,388,116730.58
+2016-03,Cardio Equipment,333,96493.85
+2016-03,Women's Apparel,532,82935.0
+2016-03,Water Sports,398,81458.47
+2016-03,Men's Footwear,567,78796.0
+2016-03,Indoor/Outdoor Games,482,75061.53
+2016-03,Shop By Sport,294,34376.51
+2016-03,Electronics,102,10202.86
+2016-03,Girls' Apparel,45,5774.26
+2016-03,Accessories,61,3970.26
+2016-03,Baseball & Softball,20,2892.52
+2016-03,Trade-In,42,2236.53
+2016-03,Golf Gloves,37,2183.21
+2016-03,Golf Balls,39,1545.01
+2016-03,Tennis & Racquet,12,1409.56
+2016-03,Golf Shoes,8,1322.75
+2016-03,Hockey,21,1169.58
+2016-03,Boxing & MMA,8,972.99
+2016-03,Hunting & Shooting,12,832.08
+2016-03,Lacrosse,12,774.43
+2016-03,Fitness Accessories,10,644.52
+2016-03,Golf Apparel,8,546.62
+2016-04,Fishing,459,189559.76
+2016-04,Cleats,615,120129.72
+2016-04,Camping & Hiking,349,103633.53
+2016-04,Cardio Equipment,317,99295.97
+2016-04,Women's Apparel,513,80845.25
+2016-04,Men's Footwear,579,79779.37
+2016-04,Water Sports,386,77047.71
+2016-04,Indoor/Outdoor Games,494,73905.93
+2016-04,Shop By Sport,308,37169.87
+2016-04,Electronics,89,9159.75
+2016-04,Accessories,79,5282.11
+2016-04,Girls' Apparel,41,4970.97
+2016-04,Baseball & Softball,24,3260.85
+2016-04,Golf Shoes,15,2999.75
+2016-04,Tennis & Racquet,18,2704.53
+2016-04,Trade-In,38,1942.73
+2016-04,Golf Balls,45,1935.01
+2016-04,Golf Gloves,27,1798.39
+2016-04,Hunting & Shooting,11,1153.84
+2016-04,Fitness Accessories,10,963.61
+2016-04,Lacrosse,14,892.87
+2016-04,Hockey,17,818.01
+2016-04,Boxing & MMA,5,659.08
+2016-04,Golf Apparel,11,584.31
+2016-05,Fishing,429,180362.24
+2016-05,Cleats,657,131097.08
+2016-05,Camping & Hiking,383,114713.22
+2016-05,Water Sports,450,92690.84
+2016-05,Women's Apparel,554,86308.75
+2016-05,Cardio Equipment,299,85890.66
+2016-05,Indoor/Outdoor Games,504,79568.47
+2016-05,Men's Footwear,585,79119.03
+2016-05,Shop By Sport,308,34571.75
+2016-05,Electronics,109,11717.49
+2016-05,Accessories,74,4692.98
+2016-05,Girls' Apparel,47,4600.11
+2016-05,Baseball & Softball,22,3051.75
+2016-05,Golf Shoes,14,2691.0
+2016-05,Golf Gloves,33,2565.4
+2016-05,Golf Balls,49,2297.78
+2016-05,Boxing & MMA,12,1914.04
+2016-05,Trade-In,31,1585.22
+2016-05,Hockey,21,1346.27
+2016-05,Fitness Accessories,13,1303.03
+2016-05,Tennis & Racquet,10,1181.21
+2016-05,Golf Apparel,11,750.82
+2016-05,Lacrosse,6,479.55
+2016-05,Hunting & Shooting,8,479.52
+2016-06,Fishing,471,196225.4
+2016-06,Cleats,611,117703.12
+2016-06,Camping & Hiking,377,113637.81
+2016-06,Cardio Equipment,331,95022.82
+2016-06,Women's Apparel,550,84552.75
+2016-06,Men's Footwear,571,78456.73
+2016-06,Water Sports,364,73880.89
+2016-06,Indoor/Outdoor Games,455,71127.14
+2016-06,Shop By Sport,303,33532.46
+2016-06,Electronics,111,11804.51
+2016-06,Girls' Apparel,49,5057.94
+2016-06,Accessories,54,3943.24
+2016-06,Golf Balls,53,2520.41
+2016-06,Golf Shoes,11,2288.33
+2016-06,Golf Gloves,27,2021.39
+2016-06,Baseball & Softball,13,1637.1
+2016-06,Tennis & Racquet,14,1477.47
+2016-06,Hockey,20,1459.49
+2016-06,Boxing & MMA,11,1314.32
+2016-06,Trade-In,23,1141.56
+2016-06,Hunting & Shooting,11,974.06
+2016-06,Lacrosse,11,750.95
+2016-06,Fitness Accessories,6,480.75
+2016-06,Golf Apparel,9,437.37
+2016-07,Fishing,466,187951.84
+2016-07,Cleats,602,119983.11
+2016-07,Camping & Hiking,370,112559.38
+2016-07,Cardio Equipment,336,101189.59
+2016-07,Water Sports,450,92603.85
+2016-07,Women's Apparel,551,88466.5
+2016-07,Indoor/Outdoor Games,517,80985.66
+2016-07,Men's Footwear,584,80253.83
+2016-07,Shop By Sport,289,33019.4
+2016-07,Electronics,110,11607.1
+2016-07,Girls' Apparel,45,5143.64
+2016-07,Baseball & Softball,35,4829.22
+2016-07,Accessories,61,4063.85
+2016-07,Golf Balls,50,2441.95
+2016-07,Golf Gloves,26,2103.25
+2016-07,Boxing & MMA,14,2091.87
+2016-07,Trade-In,36,1995.78
+2016-07,Golf Shoes,11,1835.6
+2016-07,Tennis & Racquet,14,1583.18
+2016-07,Hockey,27,1561.39
+2016-07,Hunting & Shooting,10,875.85
+2016-07,Fitness Accessories,8,823.49
+2016-07,Golf Apparel,11,685.05
+2016-07,Lacrosse,9,562.02
+2016-08,Fishing,463,192013.62
+2016-08,Cleats,623,124632.04
+2016-08,Camping & Hiking,378,112901.35
+2016-08,Cardio Equipment,367,104199.99
+2016-08,Women's Apparel,582,93483.25
+2016-08,Men's Footwear,605,84727.4
+2016-08,Water Sports,414,82420.41
+2016-08,Indoor/Outdoor Games,491,72145.18
+2016-08,Shop By Sport,321,37108.17
+2016-08,Electronics,120,13578.21
+2016-08,Girls' Apparel,41,4892.15
+2016-08,Accessories,48,3334.75
+2016-08,Golf Gloves,41,2228.28
+2016-08,Boxing & MMA,15,2038.56
+2016-08,Golf Balls,38,1784.3
+2016-08,Baseball & Softball,12,1691.09
+2016-08,Trade-In,33,1602.99
+2016-08,Golf Shoes,11,1512.55
+2016-08,Hockey,25,1495.44
+2016-08,Fitness Accessories,16,1312.99
+2016-08,Tennis & Racquet,8,1139.82
+2016-08,Hunting & Shooting,11,900.3
+2016-08,Golf Apparel,16,871.75
+2016-08,Lacrosse,6,394.35
+2016-09,Fishing,446,182566.13
+2016-09,Cleats,620,119904.15
+2016-09,Camping & Hiking,347,103888.51
+2016-09,Cardio Equipment,314,92167.39
+2016-09,Water Sports,428,85018.27
+2016-09,Women's Apparel,528,83410.5
+2016-09,Men's Footwear,583,79897.66
+2016-09,Indoor/Outdoor Games,515,78249.7
+2016-09,Shop By Sport,291,34725.38
+2016-09,Electronics,116,12548.62
+2016-09,Girls' Apparel,44,4577.46
+2016-09,Accessories,60,4382.98
+2016-09,Golf Balls,66,3182.15
+2016-09,Baseball & Softball,18,2915.16
+2016-09,Golf Shoes,11,1933.75
+2016-09,Trade-In,39,1909.4
+2016-09,Tennis & Racquet,13,1632.25
+2016-09,Hunting & Shooting,17,1540.59
+2016-09,Boxing & MMA,8,1372.88
+2016-09,Hockey,17,1173.88
+2016-09,Golf Gloves,22,1097.28
+2016-09,Fitness Accessories,8,949.28
+2016-09,Golf Apparel,13,768.61
+2016-09,Lacrosse,8,559.64
+2016-10,Fishing,446,182834.11
+2016-10,Cleats,629,122847.59
+2016-10,Camping & Hiking,376,113663.3
+2016-10,Cardio Equipment,334,92191.81
+2016-10,Women's Apparel,563,90476.0
+2016-10,Indoor/Outdoor Games,561,89613.71
+2016-10,Water Sports,438,88112.1
+2016-10,Men's Footwear,609,84669.55
+2016-10,Shop By Sport,310,36019.28
+2016-10,Electronics,121,14489.4
+2016-10,Accessories,72,5327.35
+2016-10,Girls' Apparel,45,4901.93
+2016-10,Baseball & Softball,20,2624.84
+2016-10,Golf Gloves,34,2361.9
+2016-10,Golf Balls,51,2108.87
+2016-10,Boxing & MMA,14,1949.23
+2016-10,Trade-In,36,1588.23
+2016-10,Golf Shoes,13,1574.63
+2016-10,Tennis & Racquet,8,1057.25
+2016-10,Hockey,20,985.79
+2016-10,Fitness Accessories,9,816.3
+2016-10,Hunting & Shooting,10,692.03
+2016-10,Lacrosse,13,505.53
+2016-10,Golf Apparel,10,471.55
+2016-11,Fishing,485,201271.12
+2016-11,Cleats,614,121864.69
+2016-11,Camping & Hiking,376,114984.71
+2016-11,Cardio Equipment,343,106795.61
+2016-11,Water Sports,413,85311.25
+2016-11,Women's Apparel,543,82895.25
+2016-11,Indoor/Outdoor Games,499,79043.71
+2016-11,Men's Footwear,544,76603.74
+2016-11,Shop By Sport,309,33861.47
+2016-11,Electronics,113,11845.04
+2016-11,Accessories,67,4852.0
+2016-11,Girls' Apparel,29,3713.57
+2016-11,Boxing & MMA,17,3085.46
+2016-11,Baseball & Softball,17,2725.89
+2016-11,Golf Gloves,38,2373.32
+2016-11,Golf Balls,47,2168.3
+2016-11,Trade-In,23,1283.76
+2016-11,Hockey,20,1283.38
+2016-11,Tennis & Racquet,12,1210.21
+2016-11,Hunting & Shooting,13,1105.26
+2016-11,Fitness Accessories,10,904.85
+2016-11,Lacrosse,10,873.89
+2016-11,Golf Apparel,12,654.35
+2016-11,Golf Shoes,3,486.53
+2016-12,Fishing,456,188733.8
+2016-12,Cleats,639,127119.18
+2016-12,Camping & Hiking,357,106447.32
+2016-12,Cardio Equipment,358,105397.16
+2016-12,Indoor/Outdoor Games,521,83610.88
+2016-12,Women's Apparel,542,83492.25
+2016-12,Water Sports,399,80212.54
+2016-12,Men's Footwear,571,80143.99
+2016-12,Shop By Sport,306,34529.3
+2016-12,Electronics,103,11584.49
+2016-12,Accessories,74,5283.32
+2016-12,Girls' Apparel,45,5204.87
+2016-12,Golf Balls,60,2902.56
+2016-12,Baseball & Softball,20,2807.29
+2016-12,Golf Shoes,13,2759.25
+2016-12,Golf Gloves,36,2354.37
+2016-12,Tennis & Racquet,14,1721.55
+2016-12,Trade-In,31,1503.75
+2016-12,Boxing & MMA,9,1340.18
+2016-12,Fitness Accessories,13,1230.59
+2016-12,Hockey,21,1206.14
+2016-12,Lacrosse,14,1057.83
+2016-12,Hunting & Shooting,11,899.68
+2016-12,Golf Apparel,11,570.6
+2017-01,Fishing,436,180772.22
+2017-01,Cleats,615,122331.65
+2017-01,Camping & Hiking,383,114434.24
+2017-01,Cardio Equipment,365,109845.34
+2017-01,Women's Apparel,550,88824.75
+2017-01,Indoor/Outdoor Games,534,79529.94
+2017-01,Water Sports,386,77635.68
+2017-01,Men's Footwear,562,77427.87
+2017-01,Shop By Sport,332,38630.61
+2017-01,Electronics,92,11014.9
+2017-01,Accessories,63,3860.3
+2017-01,Girls' Apparel,30,2886.06
+2017-01,Golf Balls,51,2838.99
+2017-01,Baseball & Softball,24,2807.29
+2017-01,Tennis & Racquet,14,2052.2
+2017-01,Golf Gloves,24,1709.72
+2017-01,Boxing & MMA,11,1697.47
+2017-01,Trade-In,28,1584.49
+2017-01,Golf Shoes,10,1526.85
+2017-01,Lacrosse,14,998.59
+2017-01,Fitness Accessories,10,930.2
+2017-01,Hunting & Shooting,10,858.9
+2017-01,Hockey,13,765.42
+2017-01,Golf Apparel,9,508.93
+2017-02,Fishing,413,172884.65
+2017-02,Cleats,576,115085.56
+2017-02,Camping & Hiking,374,113916.79
+2017-02,Cardio Equipment,358,110848.0
+2017-02,Women's Apparel,533,87925.5
+2017-02,Water Sports,389,79550.57
+2017-02,Indoor/Outdoor Games,501,79252.61
+2017-02,Men's Footwear,494,67649.46
+2017-02,Shop By Sport,250,28505.76
+2017-02,Electronics,97,10839.28
+2017-02,Girls' Apparel,40,4687.52
+2017-02,Accessories,57,4026.24
+2017-02,Golf Shoes,15,2457.65
+2017-02,Golf Balls,47,2337.94
+2017-02,Baseball & Softball,17,1810.02
+2017-02,Tennis & Racquet,13,1800.04
+2017-02,Boxing & MMA,10,1623.81
+2017-02,Golf Gloves,28,1489.34
+2017-02,Hockey,22,1333.44
+2017-02,Trade-In,24,1077.29
+2017-02,Lacrosse,14,915.51
+2017-02,Fitness Accessories,9,730.58
+2017-02,Hunting & Shooting,7,686.17
+2017-02,Golf Apparel,9,490.55
+2017-03,Fishing,457,185663.97
+2017-03,Camping & Hiking,409,121303.75
+2017-03,Cleats,619,119489.29
+2017-03,Cardio Equipment,333,96149.71
+2017-03,Women's Apparel,555,91346.5
+2017-03,Water Sports,439,88984.05
+2017-03,Men's Footwear,614,84837.24
+2017-03,Indoor/Outdoor Games,511,77289.38
+2017-03,Shop By Sport,326,36897.53
+2017-03,Electronics,114,12767.28
+2017-03,Accessories,69,4714.32
+2017-03,Girls' Apparel,40,4477.49
+2017-03,Baseball & Softball,28,3464.65
+2017-03,Golf Gloves,34,2862.5
+2017-03,Golf Balls,46,2188.94
+2017-03,Trade-In,31,1511.52
+2017-03,Boxing & MMA,9,1440.22
+2017-03,Fitness Accessories,11,1270.84
+2017-03,Golf Shoes,8,1165.45
+2017-03,Hockey,17,1148.52
+2017-03,Tennis & Racquet,9,1105.4
+2017-03,Hunting & Shooting,12,934.48
+2017-03,Lacrosse,11,887.39
+2017-03,Golf Apparel,7,390.01
+2017-04,Fishing,455,185659.96
+2017-04,Cleats,623,119985.81
+2017-04,Camping & Hiking,396,117411.53
+2017-04,Cardio Equipment,315,98020.78
+2017-04,Water Sports,418,86433.19
+2017-04,Indoor/Outdoor Games,512,82345.91
+2017-04,Men's Footwear,552,77507.81
+2017-04,Women's Apparel,505,76564.75
+2017-04,Shop By Sport,318,37791.77
+2017-04,Electronics,72,6848.27
+2017-04,Girls' Apparel,36,4489.8
+2017-04,Hunting & Shooting,25,3967.43
+2017-04,Accessories,49,3397.73
+2017-04,Boxing & MMA,14,3291.01
+2017-04,Golf Shoes,23,3268.36
+2017-04,Baseball & Softball,21,3062.28
+2017-04,Kids' Golf Clubs,17,3028.31
+2017-04,Trade-In,34,2652.51
+2017-04,Women's Golf Clubs,13,2648.75
+2017-04,Golf Gloves,28,2602.15
+2017-04,Golf Apparel,25,1883.4
+2017-04,Men's Golf Clubs,15,1773.57
+2017-04,Golf Balls,35,1479.22
+2017-04,Lacrosse,12,1291.51
+2017-04,Soccer,6,1103.71
+2017-04,Tennis & Racquet,8,915.1
+2017-04,As Seen on  TV!,2,742.93
+2017-04,Golf Bags & Carts,4,650.21
+2017-04,Strength Training,4,621.81
+2017-04,Hockey,12,601.16
+2017-04,Fitness Accessories,3,277.47
+2017-05,Fishing,468,191883.63
+2017-05,Camping & Hiking,407,121555.73
+2017-05,Cleats,630,119485.17
+2017-05,Cardio Equipment,335,97046.53
+2017-05,Water Sports,429,87133.15
+2017-05,Men's Footwear,620,86433.5
+2017-05,Women's Apparel,507,83327.5
+2017-05,Indoor/Outdoor Games,494,79835.85
+2017-05,Shop By Sport,319,39714.11
+2017-05,Kids' Golf Clubs,65,13289.21
+2017-05,Men's Golf Clubs,67,10595.62
+2017-05,Golf Gloves,48,9303.16
+2017-05,Women's Golf Clubs,40,8223.1
+2017-05,Golf Shoes,42,7597.72
+2017-05,Soccer,35,6466.29
+2017-05,Boxing & MMA,20,5937.84
+2017-05,As Seen on  TV!,18,4586.03
+2017-05,Lacrosse,18,4189.06
+2017-05,Trade-In,18,4033.57
+2017-05,Hunting & Shooting,25,3988.51
+2017-05,Golf Bags & Carts,18,2749.57
+2017-05,Golf Apparel,21,2478.88
+2017-05,Baseball & Softball,15,2157.45
+2017-05,Strength Training,7,1187.87
+2017-06,Fishing,451,188331.82
+2017-06,Camping & Hiking,366,110612.53
+2017-06,Cleats,541,104298.45
+2017-06,Cardio Equipment,301,89997.76
+2017-06,Women's Apparel,536,85046.0
+2017-06,Water Sports,405,82842.39
+2017-06,Men's Footwear,570,78786.9
+2017-06,Indoor/Outdoor Games,460,69680.93
+2017-06,Shop By Sport,296,35541.05
+2017-06,Kids' Golf Clubs,59,12915.09
+2017-06,Golf Shoes,56,11291.48
+2017-06,Golf Gloves,43,8652.13
+2017-06,Men's Golf Clubs,57,8416.4
+2017-06,Boxing & MMA,32,7765.01
+2017-06,Women's Golf Clubs,34,6810.32
+2017-06,Soccer,30,5363.85
+2017-06,Hunting & Shooting,18,3912.68
+2017-06,Lacrosse,12,3842.61
+2017-06,Golf Apparel,30,3390.75
+2017-06,As Seen on  TV!,10,2443.75
+2017-06,Strength Training,13,2194.29
+2017-06,Trade-In,9,1889.91
+2017-06,Baseball & Softball,12,1786.28
+2017-06,Golf Bags & Carts,11,1633.59
+2017-07,Fishing,492,195967.41
+2017-07,Cleats,652,124261.52
+2017-07,Camping & Hiking,382,116226.61
+2017-07,Cardio Equipment,356,103290.89
+2017-07,Water Sports,424,84601.29
+2017-07,Women's Apparel,530,83977.0
+2017-07,Men's Footwear,589,82578.68
+2017-07,Indoor/Outdoor Games,504,77939.15
+2017-07,Shop By Sport,324,38896.05
+2017-07,Kids' Golf Clubs,64,11976.38
+2017-07,Men's Golf Clubs,62,9994.78
+2017-07,Women's Golf Clubs,40,8864.35
+2017-07,Golf Shoes,46,8731.14
+2017-07,Boxing & MMA,30,6425.99
+2017-07,Golf Gloves,31,6252.27
+2017-07,Hunting & Shooting,27,6181.93
+2017-07,As Seen on  TV!,19,5495.44
+2017-07,Soccer,31,4916.44
+2017-07,Trade-In,15,3413.6
+2017-07,Lacrosse,13,3291.66
+2017-07,Golf Apparel,26,2847.49
+2017-07,Strength Training,14,2416.37
+2017-07,Baseball & Softball,14,1992.66
+2017-07,Golf Bags & Carts,12,1884.33
+2017-08,Fishing,485,196945.36
+2017-08,Cleats,621,124659.92
+2017-08,Camping & Hiking,347,105277.4
+2017-08,Cardio Equipment,345,103533.39
+2017-08,Water Sports,450,92783.84
+2017-08,Women's Apparel,563,86471.25
+2017-08,Men's Footwear,582,79263.32
+2017-08,Indoor/Outdoor Games,486,76201.84
+2017-08,Shop By Sport,288,35934.83
+2017-08,Kids' Golf Clubs,67,13984.73
+2017-08,Women's Golf Clubs,48,11902.21
+2017-08,Golf Shoes,45,8914.04
+2017-08,Boxing & MMA,33,8368.7
+2017-08,Golf Gloves,41,8355.58
+2017-08,Men's Golf Clubs,58,7577.92
+2017-08,Hunting & Shooting,27,5875.97
+2017-08,Trade-In,23,5687.25
+2017-08,Soccer,27,4928.88
+2017-08,Golf Apparel,41,4582.44
+2017-08,As Seen on  TV!,15,4109.58
+2017-08,Strength Training,22,3697.79
+2017-08,Lacrosse,11,2989.69
+2017-08,Golf Bags & Carts,16,2486.09
+2017-08,Baseball & Softball,14,1975.86
+2017-09,Fishing,495,203409.0
+2017-09,Cleats,616,121330.81
+2017-09,Camping & Hiking,391,117621.52
+2017-09,Cardio Equipment,350,98800.83
+2017-09,Water Sports,438,97357.38
+2017-09,Women's Apparel,542,88572.25
+2017-09,Men's Footwear,571,77274.48
+2017-09,Indoor/Outdoor Games,477,72283.61
+2017-09,Shop By Sport,309,36046.77
+2017-09,Kids' Golf Clubs,96,30323.05
+2017-09,Strength Training,42,22065.8
+2017-09,Basketball,56,17070.41
+2017-09,Golf Gloves,51,13031.43
+2017-09,Hockey,25,8154.03
+2017-09,Men's Golf Clubs,21,4024.5
+2017-09,Boxing & MMA,13,3946.32
+2017-09,Fitness Accessories,7,3563.93
+2017-09,Golf Shoes,13,3085.84
+2017-09,Women's Golf Clubs,6,1535.66
+2017-09,Hunting & Shooting,7,1469.2
+2017-09,Lacrosse,5,1421.86
+2017-09,As Seen on  TV!,4,1141.88
+2017-09,Soccer,7,1130.78
+2017-09,Trade-In,4,882.46
+2017-09,Golf Apparel,7,799.18
+2017-09,Baseball & Softball,5,768.75
+2017-10,Computers,350,471502.5
+2017-10,Cameras ,575,233578.2
+2017-10,Children's Clothing,522,167507.19
+2017-10,Strength Training,9,16629.91
+2017-10,Consumer Electronics,49,11155.76
+2017-10,Books ,308,8597.7
+2017-10,Basketball,8,7634.92
+2017-10,Cleats,30,6624.96
+2017-10,Fishing,16,6091.67
+2017-10,Cardio Equipment,20,5630.92
+2017-10,Water Sports,22,4491.75
+2017-10,Baby ,82,4321.75
+2017-10,Camping & Hiking,13,3970.21
+2017-10,Kids' Golf Clubs,5,3956.93
+2017-10,Men's Footwear,29,3777.48
+2017-10,Women's Apparel,25,3540.0
+2017-10,Indoor/Outdoor Games,20,3189.96
+2017-10,Fitness Accessories,3,1607.97
+2017-10,CDs ,133,1352.86
+2017-10,Shop By Sport,9,918.77
+2017-11,Garden,388,185577.47
+2017-11,Crafts,231,95796.47
+2017-11,Music,290,67959.21
+2017-11,Health and Beauty,239,63040.21
+2017-11,DVDs,367,54214.04
+2017-11,Consumer Electronics,236,53609.12
+2017-11,Men's Clothing,177,33567.33
+2017-11,Pet Supplies,127,9629.62
+2017-12,Computers,92,123892.5
+2017-12,Crafts,253,104908.4
+2017-12,Women's Clothing,272,52698.03
+2017-12,Sporting Goods,145,42738.63
+2017-12,Children's Clothing,130,41761.19
+2017-12,Consumer Electronics,146,33172.68
+2017-12,DVDs,109,16089.48
+2017-12,Pet Supplies,119,9070.04
+2017-12,Video Games,228,8130.51
+2017-12,Cameras ,17,6918.48
+2017-12,Baby ,125,6635.65
+2017-12,Books ,97,2705.72
+2017-12,Toys,253,2623.05
+2017-12,CDs ,138,1397.17
+2018-01,Women's Clothing,378,73308.9
+2018-01,Sporting Goods,212,62324.98
+2018-01,Garden,96,46187.99
+2018-01,Music,144,33728.08
+2018-01,Health and Beauty,123,32317.9
+2018-01,Video Games,610,21788.69
+2018-01,Pet Supplies,246,18618.64
+2018-01,Men's Clothing,31,5798.38
+2018-01,Toys,276,2862.63
+2018-01,DVDs,7,1015.86
